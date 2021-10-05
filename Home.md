@@ -5,7 +5,7 @@ The level is a frozen tower/fortress, notably employing cooler colors than much 
 
 Map:
 
-![Map](file:///C:/Users/dfmcd/OneDrive%20-%20Columbia%20College%20Chicago/Pictures/gamedevproj/Quake/Map.png)
+![Map](https://github.com/mcdonaldduncan/ProjectQuake/blob/main/Map.png)
 
 
 Textures:
