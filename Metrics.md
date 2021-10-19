@@ -1,4 +1,4 @@
-# Metrics
+# Gameplay Metrics
 * Min Path: 32 units
 * Half Cover: 32 units
 * Full Cover: 64 units
