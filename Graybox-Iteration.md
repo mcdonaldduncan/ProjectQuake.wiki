@@ -22,7 +22,11 @@ This alpha version of the level features all interactive elements, resource pick
 ![3.5](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Capture3.5.PNG)
 
 ## Thematic Architecture
-![arch1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch1.PNG)![arch2](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch2.PNG)![arch3](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch3.PNG)
+![arch1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch1.PNG)
+
+![arch2](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch2.PNG)
+
+![arch3](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Graybox%20Iteration/Arch3.PNG)
 
 
 
