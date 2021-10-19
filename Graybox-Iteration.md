@@ -1,2 +1,1 @@
-# Graybox Iteration
 ### In this most recent iteration of my multiplayer Quake level I integrated changes inspired by the feedback received during [Playtest 1](https://github.com/mcdonaldduncan/ProjectQuake/wiki/Playtest-1). Along with the changes made based of feedback, a few architectural motifs were scattered throughout the map to reinforce my intended theme.
