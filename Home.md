@@ -3,12 +3,12 @@
 
 The level is a frozen tower/fortress, notably employing cooler colors than much of Quake. The aesthetic will mirror frozen representations of the afterlife such as Helheim from Norse mythology. The tower design of the map will allow players multiple levels of arenas and focal points.  Verticality can be pivotal for dynamic combat scenarios, this map aims to reinforce this trait by providing multi layered arenas with memorable and varied accessibility. Players should feel mobile among all three floors while experiencing varied close quarters engagements on each floor. Each main area has an exterior section that allows for more varied movement through the map.
 
-2D Map:
+# 2D Map:
 
 ![Map](https://github.com/mcdonaldduncan/ProjectQuake/blob/main/Map.png)
 
 
-Textures:
+# Textures:
 
 ![Blue Wad](https://www.quaddicted.com/files/wads/bigblue.zip_blue.wad.jpg)
 
