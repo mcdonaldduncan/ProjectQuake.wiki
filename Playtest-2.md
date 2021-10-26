@@ -9,6 +9,7 @@ After completing a second playtest and receiving feedback, I was greatly disappo
 
 ## The Outlier
 After examining the data in depth, I found that a significant cause of the abnormally low scores could be attributed to one specific respondent. One outlier responded with significantly more negative feedback than any of the other participants. Additionally, they took an issue with the damage taken if a player falls or jumps from one floor to the next. Their complaint was that it is unfair to players to have their only means of traversal incur damage. If the player had done any exploration they would find multiple avenues down besides jumping, which is meant as a risk-reward traversal method. This series of events made me realize that in level design, one must often cater to the lowest common denominator. This player had extreme difficulty falling off the map, learning the map and finding players, despite no other participants having these issues. I did implement some paths to try to encourage exploration but no matter what I do, some players will not be capable of thinking beyond the path directly in front of them.
+
 ![The Outlier](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Playtest2/table1.png)
 
 ## Average Response, Playtest 1 vs Playtest 2
