@@ -4,7 +4,7 @@ After completing a second playtest and receiving feedback, I was greatly disappo
 ## Key Changes
 ### Removed unused paths
 ### Pruned superfluous pickup locations
-### Widened paths even further
+### Widened paths further
 ### added paths to more clearly indicate flow on upper level
 
 ## The Outlier
