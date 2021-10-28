@@ -10,14 +10,14 @@ Despite wanting to place as much blue as possible in the map, I had to ensure a 
 
 In addition to the overarching attempts at coherent orientation I specifically targeted the entrances and exits of portals. My goal was to mirror textures and architecture at both the entrance and exit of portals to better orient players and allow them to quickly encode the connections between portals.
 
-## Portal One Entrance
+## Portal 1 Entrance
 ![1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Texturing/clip1.PNG)
-## Portal One Exit
+## Portal 1 Exit
 ![2](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Texturing/clip2.PNG)
 
-## Portal Two Entrance
+## Portal 2 Entrance
 ![3](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Texturing/clip3.PNG)
-## Portal Two Exit
+## Portal 2 Exit
 ![4](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Texturing/clip4.PNG)
 
 
