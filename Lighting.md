@@ -2,7 +2,7 @@
 I wanted to implement lighting strategically to guide the player and provide leading cues. I also wanted the level to be somewhat dim to invoke a spooky atmosphere while keeping map components visibly legible. My number one goal was to help players identify teleporters and other traversal methods.
 
 ## Guidance
-Teleporters can be tricky so I did my utmost to make them clear and understandable with lighting.
+Teleporters can be confusing without proper pedagogical elements, I implemented both guiding lights and textures to orient the player while utilizing portal traversal. See [Texturing](https://github.com/mcdonaldduncan/ProjectQuake/wiki/Texturing) for a breakdown of texture and geometry guidance around portals.
 ![lighting](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Lighting/clip7.PNG)
 
 
