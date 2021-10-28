@@ -3,6 +3,8 @@ I wanted to implement lighting strategically to guide the player and provide lea
 
 ## Guidance
 Teleporters can be confusing without proper pedagogical elements, I implemented both guiding lights and textures to orient the player while utilizing portal traversal. See [Texturing](https://github.com/mcdonaldduncan/ProjectQuake/wiki/Texturing) for a breakdown of texture and geometry guidance around portals.
+
+### Portal Guidance
 ![lighting](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Lighting/clip7.PNG)
 
 
