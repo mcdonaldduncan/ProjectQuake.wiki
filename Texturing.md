@@ -1,5 +1,7 @@
 # Immersion and Theme
 My primary goal with texture implementation was to evoke my desired theme. I chose to focus my map around frozen aspects of the afterlife found in Norse and Buddhist mythology. To reinforce this theme I textured the map most prevalently with shades of blue, leaning towards more pastel shades.
+
+## Theme Example
 ![Theme](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Texturing/clip5.PNG)
 
 
