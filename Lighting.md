@@ -9,5 +9,5 @@ Teleporters can be confusing without proper pedagogical elements, I implemented 
 
 
 ## Immersion and Theme
-My goal with theme elements is to guide and orient players while reinforcing a demonic theme in a mostly cool palette.
+My goal with theme elements is to guide and orient players while reinforcing a demonic theme in a mostly cool palette. Blue lights harshly reduce the player's ability to make out disparate details so I opted for traditional yellow/white lighting.
 ![img2](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Lighting/clip8.PNG)
