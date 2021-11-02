@@ -7,7 +7,7 @@ Playtest 3 offered an opportunity to witness players interact with the newly imp
 ### Dead end removal
 ### Additional thematic geometry and textures
 
-#Data Visualizations
+# Data Visualizations
 
 ### Participant Responses by Playtest
 ![1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectQuake/main/Playtest3/responsevstime.png)
